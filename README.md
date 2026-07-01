@@ -120,3 +120,5 @@ This solution was built for the **HackerRank Orchestrate** 24-hour hackathon cha
 ✅ **HackerRank Orchestrate Hackathon - Completed**  
 Developed a multi-modal evidence review system that verifies damage claims across cars, laptops, and packages using vision and language models with structured prompting and two-stage pipeline architecture.  
 *Certificate earned: June 2026*
+<img width="3510" height="2496" alt="Hackerrank Orchestra" src="https://github.com/user-attachments/assets/6f9d6792-4d98-4ed3-a1f8-1ee9351190cf" />
+
