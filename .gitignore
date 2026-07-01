@@ -1,0 +1,14 @@
+/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Evaluation prediction cache (regenerable; not a deliverable)
+code/evaluation/predictions/
